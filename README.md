@@ -27,13 +27,11 @@ Currently, I'm exploring **Node.js, React Native, and modern web technologies** 
 ### 🛠️ Languages and Tools
 
 **Backend**
-
 - PHP
 - Laravel
 - Node.js
 
 **Frontend**
-
 - JavaScript
 - TypeScript
 - Vue.js
@@ -43,13 +41,11 @@ Currently, I'm exploring **Node.js, React Native, and modern web technologies** 
 - CSS3
 
 **Database & APIs**
-
 - MySQL
 - REST APIs
 - JSON
 
 **Testing & Development Tools**
-
 - Git
 - Cypress
 - Unit Testing
@@ -59,25 +55,27 @@ Currently, I'm exploring **Node.js, React Native, and modern web technologies** 
 
 ### 🎓 Education
 
-**Bachelor's Degree in Computer Applications (BCA)**
-LA GRANDEE International College
+**Bachelor's Degree in Computer Applications (BCA)**  
+LA GRANDEE International College  
 April 2019 – March 2024 | Pokhara, Nepal
-
----
-
-### 📊 GitHub Statistics
-
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=xatey999&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=xatey999\&show_icons=true\&theme=tokyonight\&hide_border=true)" alt="Ujjwal's GitHub Stats" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs?username=xatey999&show_icons=true&locale=en&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs?username=xatey999\&show_icons=true\&locale=en\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages" /> \</p>
-
-\<p align="center">   \<img src="[https://github-profile-trophy.vercel.app/?username=xatey999&theme=tokyonight&no-frame=true&row=1&column=6](https://github-profile-trophy.vercel.app/?username=xatey999\&theme=tokyonight\&no-frame=true\&row=1\&column=6)" alt="GitHub Trophies" /> \</p>
 
 ---
 
 ### 🤝 Connect with Me
 
-\<p align="left">   \<a href="[https://www.linkedin.com/in/ujjwaladhikari999/](https://www.linkedin.com/in/ujjwaladhikari999/)" target="\_blank">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)" alt="LinkedIn" />   \</a>   \<a href="mailto\:ujjwal999adhikari\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-red?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email" />   \</a>   \<a href="[https://instagram.com/xatey_999](https://instagram.com/xatey_999)" target="\_blank">     \<img src="[https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)" alt="Instagram" />   \</a> \</p>
+<p align="left">
+  <a href="https://www.linkedin.com/in/ujjwaladhikari999/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn" />
+  </a>
+  <a href="mailto:ujjwal999adhikari@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://instagram.com/xatey_999" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  </a>
+</p>
 
-- 📧 **Email:** [ujjwal999adhikari@gmail.com](mailto\:ujjwal999adhikari@gmail.com)
+- 📧 **Email:** [ujjwal999adhikari@gmail.com](mailto:ujjwal999adhikari@gmail.com)
 - 💼 **LinkedIn:** [Ujjwal Adhikari](https://www.linkedin.com/in/ujjwaladhikari999/)
 - 📍 **Location:** Pokhara, Nepal
 
